@@ -1,2 +1,7 @@
 allowBuilds:
   core-js: true
+
+# Biome 2.6.12 was selected before pnpm"s default 24-hour release window elapsed.
+minimumReleaseAgeExclude:
+  - "@biomejs/biome@2.6.12"
+  - "@biomejs/cli-*@2.6.12"
